@@ -8,7 +8,9 @@ au protocole local des appareils, sans cloud : ils s'annoncent en diffusion UDP
 
 Jamais testé avec un vrai appareil : l'intégration suit le protocole tel que la
 bibliothèque aioswitcher (utilisée par Home Assistant) le lit et l'écrit, et les
-trames enregistrées par ses tests. Sans lien avec Switcher.
+trames enregistrées par ses tests.
+
+Switcher et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Switcher ni approuvée par Switcher.
 
 ## Ce que vous obtenez
 

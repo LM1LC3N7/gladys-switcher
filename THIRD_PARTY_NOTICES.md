@@ -30,5 +30,4 @@ that need the token of the Switcher account are not driven (the token is turned
 into a login with a key taken from the vendor app); toggle remotes of the
 Breeze are never played.
 
-Switcher is a trademark of its owner; this integration is not affiliated with
-Switcher.
+Switcher and its logo are trademarks of their respective owner. This integration is unofficial, is not affiliated with Switcher and is not endorsed or sponsored by it.

@@ -9,7 +9,9 @@ in UDP broadcast (captured by Gladys), then are read and driven over TCP
 
 Never tested with a real device: the integration follows the protocol as the
 aioswitcher library (used by Home Assistant) reads and writes it, and the
-frames its tests recorded. Not affiliated with Switcher.
+frames its tests recorded.
+
+Switcher and its logo are trademarks of their respective owner. This integration is unofficial, is not affiliated with Switcher and is not endorsed or sponsored by it.
 
 ## What you get
 

@@ -7,7 +7,9 @@ over their local protocol (UDP announcements captured by Gladys, TCP 9957 and
 10000). No cloud. Stops need no option; switching on and moving are off by
 default; every switch-on of a water heater carries a device timer.
 
-Never tested with a real device. Not affiliated with Switcher.
+Never tested with a real device.
+
+Switcher and its logo are trademarks of their respective owner. This integration is unofficial, is not affiliated with Switcher and is not endorsed or sponsored by it.
 
 - User guide: [English](docs/en.md), [français](docs/fr.md)
 - Protocol logic ported from [aioswitcher](https://github.com/TomerFi/aioswitcher)

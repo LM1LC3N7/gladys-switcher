@@ -112,6 +112,7 @@ to date at the end of every milestone.
   read only in v1.
 - Breeze modes mapped to `AC_MODE` (auto 0, cool 1, heat 2, dry 3, fan 4); a
   mode byte outside 1..5 is unknown (the reference shows it as cool).
+- Official logo (rule of Louis 2026-12-05): not found. https://www.switcher.co.il answers 403 (page blocked = unreadable), no logo. Owner not readable: 'their respective owner'.
 
 ## Not verified
 
